@@ -8,7 +8,7 @@
 * 유지보수가 끝난지도 3년도 넘은 noir 로 놀아보기
 * 나름대로 데이터베이스를 붙이고 `crud` 해보기.
 
-![](dog-board.jpeg)
+![](wiki/dog-board.jpeg)
 
 
 
